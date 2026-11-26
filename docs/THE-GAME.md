@@ -135,7 +135,7 @@ behind it:
 | password | what it does |
 |---|---|
 | `MAXPOINT` | stops checking the thresholds: everything unlocked |
-| ` UJM3EDC` | starts with a space, and the letters are two keyboard columns |
+| <code> UJM3EDC</code> | starts with a space, and the letters are two keyboard columns |
 | `MITAIYOENDDEMO` | jumps to the ending sequence |
 | `HYPEROFF` | sets the variable that puts the pit mechanics to work |
 | `ESCON` / `ESCOFF` | turn on and off the permission to cut the replay short |

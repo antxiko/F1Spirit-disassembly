@@ -137,7 +137,7 @@ detrás:
 | contraseña | qué hace |
 |---|---|
 | `MAXPOINT` | deja de mirar los umbrales: todo abierto |
-| ` UJM3EDC` | empieza por un espacio, y las letras son dos columnas del teclado |
+| <code> UJM3EDC</code> | empieza por un espacio, y las letras son dos columnas del teclado |
 | `MITAIYOENDDEMO` | salta a la secuencia final |
 | `HYPEROFF` | enciende la variable que en boxes pone a trabajar a los mecánicos |
 | `ESCON` / `ESCOFF` | encienden y apagan el permiso para cortar la repetición |

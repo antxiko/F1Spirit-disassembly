@@ -422,13 +422,7 @@ class TestWeb(unittest.TestCase):
 
     DOCS = os.path.join(RAIZ, "docs")
 
-    PAGINAS = [("GETTING-STARTED.md", "EMPEZAR.md"),
-               ("THE-GAME.md", "EL-JUEGO.md"),
-               ("THE-CARTRIDGE.md", "EL-CARTUCHO.md"),
-               ("THE-CODE.md", "EL-CODIGO.md"),
-               ("FINDINGS.md", "HALLAZGOS.md"),
-               ("OPEN-QUESTIONS.md", "PREGUNTAS-ABIERTAS.md"),
-               ("THE-EDITOR.md", "EL-EDITOR.md")]
+    PAGINAS = [('THE-GAME.md', 'EL-JUEGO.md'), ('THE-PICTURES.md', 'LAS-IMAGENES.md'), ('CURIOSITIES.md', 'CURIOSIDADES.md'), ('UNDER-THE-HOOD.md', 'POR-DENTRO.md'), ('THE-EDITOR.md', 'EL-EDITOR.md')]
 
     def paginas_md(self):
         for raiz, _, ficheros in os.walk(self.DOCS):
@@ -464,7 +458,7 @@ class TestWeb(unittest.TestCase):
         otros = ("Monkey", "Athletic", "Pitfall", "Antarctic", "Stardust",
                  "Temptations", "Ale Hop", "Colt 36", "Middle Earth",
                  "Time Pilot", "Frogger", "Pippols")
-        for fn in ("make_web.py", "md2html.py"):
+        for fn in ("contenido_web.py", "contenido_web.py"):
             with open(os.path.join(RAIZ, "tools", fn), encoding="utf-8") as f:
                 texto = f.read()
             for o in otros:
